@@ -6,4 +6,4 @@ How to do a GET/POST/PUT/DELETE request
 
 How to set the options
 
-[Options](https://github.com/vixez/JsonHttp/wiki/GET-POST-PUT-DELETE)
+[Options](https://github.com/vixez/JsonHttp/wiki/Options)
